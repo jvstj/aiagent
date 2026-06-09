@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* High Density Theme Custom Base and Utility Classes */
+html, body {
+  background-color: #ffffff;
+  color: #0f172a;
+  font-family: var(--font-sans);
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 #ffffff;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f8fafc;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #e2e8f0;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #cbd5e1;
+}
+
+/* Custom premium glows and typography headers mapping to the Design HTML */
+.text-brand-gradient {
+  background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-high-density-dark {
+  background-color: #f8fafc;
+}
+
+.border-high-density {
+  border-color: #e2e8f0;
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 12px rgba(249, 115, 22, 0.15);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(249, 115, 22, 0.3);
+  }
+}
+
+.ai-glowing-glow {
+  animation: pulseGlow 3s infinite ease-in-out;
+}
+
